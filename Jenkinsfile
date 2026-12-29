@@ -2,8 +2,8 @@ pipeline{
     agent any
     environment{
         DOCKER_ID='pavan1299'
-        BACKEND='${DOCKER_ID}/goodreads-backend'
-        FRONTEND='${DOCKER_ID}/goodreads-frontend'
+        BACKEND = "${DOCKER_ID}/goodreads-backend"
+        FRONTEND = "${DOCKER_ID}/goodreads-frontend"
         stages{
             stage('Checkout'){
                 steps{
